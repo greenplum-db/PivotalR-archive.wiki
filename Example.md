@@ -43,7 +43,7 @@
 
     lookat(sort(x, FALSE, NULL), 20) # look at a sample ordered randomly 
 
-    ## linear regression Examples --------
+    ## linear regression Examples ----------------------------
 
     ## fit one different model to each group of data with the same sex
     fit1 <- madlib.lm(rings ~ . - id | sex, data = x)
@@ -52,7 +52,17 @@
 
     lookat(mean((x$rings - predict(fit1, x))^2)) # mean square error
 
-    ## fit a single model to all data treating sex as a categorial variable
+    ## plot the predicted values v.s. the true values
+    ap <- x$rings # true values
+    ap$pred <- predict(fit1, x) # add a column which is the predicted values
+
+    ## If the data set is very big, you do not want to load all the 
+    ## data points into R and plot. We can just plot a random sample.
+    random.sample <- preview(sort(ap, FALSE, "random"), 1000) # sort randomly
+
+    plot(random.sample) # plot a random sample
+
+    ## fit a single model to all data treating sex as a categorial variable --------------------
     y <- x # make a copy, y is now a db.data.frame object
     y$sex <- as.factor(y$sex) # y becomes a db.Rquery object now
     fit2 <- madlib.lm(rings ~ . - id, data = y)
@@ -63,7 +73,7 @@
 
     ## logistic regression Examples --------
 
-    ## fit one different model to each group of data with the same sex
+    ## fit one different model to each group of data with the same sex --------------------
     fit3 <- madlib.glm(rings < 10 ~ . - id | sex, data = x, family = "binomial")
 
     fit3 # view the result
@@ -71,7 +81,7 @@
     ## the percentage of correct prediction
     lookat(mean((x$rings < 10) == predict(fit3, x)))
 
-    ## fit a single model to all data treating sex as a categorial variable
+    ## fit a single model to all data treating sex as a categorial variable --------------------
     y <- x # make a copy, y is now a db.data.frame object
     y$sex <- as.factor(y$sex) # y becomes a db.Rquery object now
     fit4 <- madlib.glm(rings < 10 ~ . - id, data = y, family = "binomial")
@@ -81,7 +91,7 @@
     ## the percentage of correct prediction
     lookat(mean((y$rings < 10) == predict(fit4, y)))
 
-    ## 'Group by' Examples --------
+    ## 'Group by' Examples ----------------------------
 
     ## mean value of each column except the "id" column
     preview(by(x[,-1], x$sex, mean))
@@ -89,7 +99,7 @@
     ## standard deviation of each column except the "id" column
     lookat(by(x[,-1], x$sex, sd))
 
-    ## Merge Examples --------
+    ## Merge Examples ----------------------------
 
     ## create two objects with different rows and columns
     key(x) <- "id"
@@ -100,7 +110,7 @@
 
     lookat(m, 20)
 
-    ## operator Examples --------
+    ## operator Examples ----------------------------
 
     y <- x$length + x$height + 2.3
     z <- x$length * x$height / 3
