@@ -1,3 +1,17 @@
+---------------------------
+
+***This page is for [master](https://github.com/madlib-internal/PivotalR/tree/master) branch only.***
+
+Newest features in [master](https://github.com/madlib-internal/PivotalR/tree/master)
+
+* `sample` with or without replacement
+
+* `generic.cv` for cross-validation
+
+* `generic.bagging` for bagging
+
+---------------------------
+
 ### Big Data
 
 PivotalR is an R front-end to [PostgreSQL](http://www.postgresql.org/) and all PostgreSQL-like databases like  [Pivotal Inc.](http://gopivotal.com/)'s [Greenplum Database](http://www.greenplum.com/products/greenplum-database) (GPDB), [Pivotal HD](http://www.greenplum.com/products/pivotal-hd) / [HAWQ](http://www.greenplum.com/blog/dive-in/hawq-the-new-benchmark-for-sql-on-hadoop).
