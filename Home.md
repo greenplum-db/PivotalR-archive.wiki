@@ -28,6 +28,8 @@ PivotalR also provides the R wrapper for [MADlib](http://madlib.net/). [MADlib](
 
 PivotalR mimics the regular R syntax for manipulating `data.frame` to operate on the tables stored in the databases. We strive hard to make PivotalR's learning curve as smooth as possible. 
 
+PivotalR also brings R's power graphical functionalities to Big Data stored in database or Hadoop.
+
 ### Quick Prototype of Data-Parallel Machine Learning Algorithms
 
 PivotalR enables the user to create prototypes of machine learning algorithms quickly using the regular R syntax. These prototypes acquire parallel computation power automatically when running on GPDB or HAWQ. 
