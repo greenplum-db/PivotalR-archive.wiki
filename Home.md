@@ -8,7 +8,7 @@ When running on the products of [Pivotal Inc.](http://gopivotal.com/), PivotalR 
 
 PivotalR also provides the R wrapper for [MADlib](http://madlib.net/). [MADlib](http://madlib.net/) is an open-source library for scalable in-database analytics. It provides data-parallel implementations of mathematical, statistical and machine-learning algorithms for structured and unstructured data. The number of machine learning algorithms that MADlib covers is quickly increasing.
 
-## Easily Exploring Data 
+## Easily Exploring Data Using the Familiar R Syntax
 
 ## Quick Prototype of Data-Parallel Machine Learning Algorithms 
 
