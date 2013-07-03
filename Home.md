@@ -12,6 +12,8 @@ Newest features in [master](https://github.com/madlib-internal/PivotalR/tree/mas
 
 ---------------------------
 
+PivotalR is an R package, which you can download from [CRAN](http://cran.r-project.org/web/packages/PivotalR/index.html). However, [GitHub](https://github.com/madlib-internal/PivotalR) has the latest code, which has many more functionalities but is less stable.
+
 ### Big Data
 
 PivotalR is an R front-end to [PostgreSQL](http://www.postgresql.org/) and all PostgreSQL-like databases like  [Pivotal Inc.](http://gopivotal.com/)'s [Greenplum Database](http://www.greenplum.com/products/greenplum-database) (GPDB), [Pivotal HD](http://www.greenplum.com/products/pivotal-hd) / [HAWQ](http://www.greenplum.com/blog/dive-in/hawq-the-new-benchmark-for-sql-on-hadoop).
@@ -24,7 +26,16 @@ PivotalR also provides the R wrapper for [MADlib](http://madlib.net/). [MADlib](
 
 ### Easily Exploring Data Using the Familiar R Syntax
 
-### Quick Prototype of Data-Parallel Machine Learning Algorithms 
+PivotalR mimics the regular R syntax for manipulating `data.frame` to operate on the tables stored in the databases. We strive hard to make PivotalR's learning curve as smooth as possible. 
 
+### Quick Prototype of Data-Parallel Machine Learning Algorithms
+
+PivotalR enables the user to create prototypes of machine learning algorithms quickly using the regular R syntax. These prototypes acquire parallel computation power automatically when running on GPDB or HAWQ. 
+
+Thus, first copy your R script and then make proper changes to make the script runnable in PivotalR. The goal of PivotalR is to minimize the amount of changes that are needed to convert a normal R script to parallel R script.
+
+See here for some examples.
+
+### Minimizing the data flow between R and databases
 
 [The demo script of PivotalR](https://github.com/madlib-internal/PivotalR/wiki/Example)
