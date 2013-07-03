@@ -38,6 +38,6 @@ See here for some examples.
 
 ### Minimizing the data flow between R and databases
 
-![plot of chunk unnamed-chunk-3](https://github.com/madlib-internal/PivotalR/wiki/figure/class-hierarchy.png)
+<img src="https://github.com/madlib-internal/PivotalR/wiki/figure/class-hierarchy.png" alt="PivotalR class hierarchy structure" width="540" height="280" border="10" />
 
 [The demo script of PivotalR](https://github.com/madlib-internal/PivotalR/wiki/Example)
