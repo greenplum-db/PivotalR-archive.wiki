@@ -22,14 +22,18 @@ PivotalR is an R package, which you can download from [CRAN](http://cran.r-proje
 
 ### GUI
 
+* Display the summary of a table in GUI
+
 <img
 src="https://github.com/madlib-internal/PivotalR/wiki/figure/gui_table.png"
-alt="Table's summary view" width="540" height="280"
+alt="Table's summary view" width="810" height="400"
 border="10" />
+
+* Linear regression in GUI
 
 <img
 src="https://github.com/madlib-internal/PivotalR/wiki/figure/gui_linregr.png"
-alt="Linear regression" width="540" height="280"
+alt="Linear regression" width="810" height="400"
 border="10" /> 
 
 ### Big Data
