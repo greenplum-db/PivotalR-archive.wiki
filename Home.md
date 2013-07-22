@@ -4,15 +4,33 @@
 
 Newest features in [master](https://github.com/madlib-internal/PivotalR/tree/master)
 
+* A graphical user interface based upon package [`shiny`](http://www.rstudio.com/shiny/)
+
 * `sample` with or without replacement
 
 * `generic.cv` for cross-validation
 
 * `generic.bagging` for bagging
 
+* `crossprod` for multiplication of two matrices
+
+* Full support for columns with array values
+
 ---------------------------
 
 PivotalR is an R package, which you can download from [CRAN](http://cran.r-project.org/web/packages/PivotalR/index.html). However, [GitHub](https://github.com/madlib-internal/PivotalR) has the latest code, which has many more functionalities but is less stable.
+
+### GUI
+
+<img
+src="https://github.com/madlib-internal/PivotalR/wiki/figure/gui_table.png"
+alt="Table's summary view" width="540" height="280"
+border="10" />
+
+<img
+src="https://github.com/madlib-internal/PivotalR/wiki/figure/gui_linregr.png"
+alt="Linear regression" width="540" height="280"
+border="10" /> 
 
 ### Big Data
 
