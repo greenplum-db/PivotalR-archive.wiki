@@ -67,7 +67,7 @@
 
     length(fit)
 
-    fit[[1]]
+    fit\[[1]]
 
     groups(fit)
 
