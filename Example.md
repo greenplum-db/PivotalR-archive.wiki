@@ -67,11 +67,11 @@
 
     length(fit)
 
-    fit\[[1]]
+    fit[ [1] ]
 
     groups(fit)
 
-    groups(fit[[1]])
+    groups(fit[ [1] ])
 
     ## apply the model onto data in another database
     lookat(mean((x$rings - predict(fit, x))^2)) # mean square error
@@ -80,7 +80,8 @@
 
     plot(lookat(sort(ap, FALSE, NULL), 100)) # plot a random sample
 
-    ap <- cbind(x$rings[x$sex == "I"], predict(fit[[1]], x[x$sex == "I",]))
+    idx <- which(groups(fit)[ [1] ] == "I")
+    ap <- cbind(x$rings[x$sex == "I"], predict(fit[ [idx] ], x[x$sex == "I",]))
 
     plot(lookat(sort(ap, FALSE, NULL), 100)) # plot a random sample
 
