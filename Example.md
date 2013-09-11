@@ -9,139 +9,228 @@
     ## get help for a function
     help(madlib.lm)
 
-    ## create multiple connections to different databases
-    db.connect(port = 5433) # connection 1, use default values for the parameters
+    ## connect to a local database
+    db.connect(port = 14526, dbname = "madlib")
 
-    db.connect(dbname = "test", user = "qianh1", password = "", host = "remote.machine.com", madlib = "madlib07", port = 5432) # connection 2
+    ## connect to HAWQ
+    db.connect(port = 18526, dbname = "madlib") 
 
-    db.list() # list the info for all the connections
+    ## connect to DCA
+    db.connect(host = "dca1-mdw1.dan.dh.greenplum.com", user = "gpadmin",
+               password = "changeme", dbname = "dstraining") 
 
-    ## list all tables/views that has "ornst" in the name
-    db.objects("ornst")
+    db.list() # list connections
 
-    ## list all tables/views
-    db.objects(conn.id = 1)
+    db.objects() # list all tables in connection 1
 
-    ## create a table and the R object pointing to the table
-    ## using the example data that comes with this package
-    delete("abalone")
-    x <- as.db.data.frame(abalone, "abalone")
+    db.objects("madlibtestdata.dt") # search table in connection 1
 
-    ## OR if the table already exists, you can create the wrapper directly
-    ## x <- db.data.frame("abalone")
+    ## wrapper of a table in connection 1
+    x <- db.data.frame("madlibtestdata.dt_abalone")
 
-    dim(x) # dimension of the data table
-   
-    names(x) # column names of the data table
+    x
 
-    madlib.summary(x) # look at a summary for each column
+    ## wrapper of a table in connection 2
+    y <- db.data.frame("madlibtestdata.dt_abalone", conn.id = 2)
 
-    preview(x, 20) # look at a sample of the data
-  
-    ## look at a sample sorted by id column
-    lookat(sort(x, decreasing = FALSE, x$id), 20) # 'lookat' is the same as 'preview'
-
-    lookat(sort(x, FALSE, NULL), 20) # look at a sample ordered randomly 
-
-    ## linear regression Examples ----------------------------
-
-    ## fit one different model to each group of data with the same sex
-    fit1 <- madlib.lm(rings ~ . - id | sex, data = x)
-
-    fit1 # view the result
-
-    lookat(mean((x$rings - predict(fit1, x))^2)) # mean square error
-
-    ## plot the predicted values v.s. the true values
-    ap <- x$rings # true values
-    ap$pred <- predict(fit1, x) # add a column which is the predicted values
-
-    ## If the data set is very big, you do not want to load all the 
-    ## data points into R and plot. We can just plot a random sample.
-    random.sample <- preview(sort(ap, FALSE, "random"), 1000) # sort randomly
-
-    plot(random.sample) # plot a random sample
-
-    ## fit a single model to all data treating sex as a categorial variable --------------------
-    y <- x # make a copy, y is now a db.data.frame object
-    y$sex <- as.factor(y$sex) # y becomes a db.Rquery object now
-    fit2 <- madlib.lm(rings ~ . - id, data = y)
-
-    fit2 # view the result
-
-    lookat(mean((y$rings - predict(fit2, y))^2)) # mean square error
-
-    ## logistic regression Examples --------
-
-    ## fit one different model to each group of data with the same sex --------------------
-    fit3 <- madlib.glm(rings < 10 ~ . - id | sex, data = x, family = "binomial")
-
-    fit3 # view the result
-
-    ## the percentage of correct prediction
-    lookat(mean((x$rings < 10) == predict(fit3, x)))
-
-    ## fit a single model to all data treating sex as a categorial variable --------------------
-    y <- x # make a copy, y is now a db.data.frame object
-    y$sex <- as.factor(y$sex) # y becomes a db.Rquery object now
-    fit4 <- madlib.glm(rings < 10 ~ . - id, data = y, family = "binomial")
-
-    fit4 # view the result
-
-    ## the percentage of correct prediction
-    lookat(mean((y$rings < 10) == predict(fit4, y)))
-
-    ## 'Group by' Examples ----------------------------
-
-    ## mean value of each column except the "id" column
-    preview(by(x[,-1], x$sex, mean))
-
-    ## standard deviation of each column except the "id" column
-    lookat(by(x[,-1], x$sex, sd))
-
-    ## Merge Examples ----------------------------
-
-    ## create two objects with different rows and columns
-    key(x) <- "id"
-    y <- x[1:200, 1:6]
-    z <- x[201:400, c(1,2,4,5)]
-
-    m <- merge(y, z, by = c("id", "sex"))
-
-    lookat(m, 20)
-
-    ## operator Examples ----------------------------
-
-    y <- x$length + x$height + 2.3
-    z <- x$length * x$height / 3
-
-    preview(y < z, 20)
-
-    ## ------------------------------------------------------------------------
-    ## Deal with NULL values
-
-    delete("null_data")
-    x <- as.db.data.frame(null.data, "null_data")
-
-    ## OR if the table already exists, you can create the wrapper directly
-    ## x <- db.data.frame("null_data")
+    y
 
     dim(x)
 
-    names(x)
+    names(x) # column names
 
-    ## ERROR, because of NULL values
-    fit <- madlib.lm(sf_mrtg_pct_assets ~ ., data = x)
+    x$rings
 
-    ## remove NULL values
-    y <- x # make a copy
-    for (i in 1:10) y <- y[!is.na(y[i]),]
+    content(x$rings)
 
-    dim(y)
+    lookat(x$rings, 10)
 
-    fit <- madlib.lm(sf_mrtg_pct_assets ~ ., data = y)
+    lookat(mean(x$rings)) # mean value of a column
 
-    fit
+    ## wrapper of MADlib summary
+    madlib.summary(y)
 
-    ## Or we can replace all NULL values
-    x[is.na(x)] <- 45
+    lookat(x, 10) # look at a sample of table
+
+    lookat(sort(x, FALSE, x$id), 10) # ordered by id
+
+    lookat(sort(x, FALSE, NULL), 20) # look at a sample ordered randomly
+
+    ## ----------------------------------------------------------------------
+    ## ----------------------------------------------------------------------
+    ## linear regression Examples --------------------------------
+
+    ## fit one different model to each group of data with the same sex
+    fit <- madlib.lm(rings ~ . - id | sex, data = y)
+
+    fit # view the result
+
+    length(fit)
+
+    fit[[1]]
+
+    groups(fit)
+
+    groups(fit[[1]])
+
+    ## apply the model onto data in another database
+    lookat(mean((x$rings - predict(fit, x))^2)) # mean square error
+
+    ap <- cbind(x$rings, predict(fit, x)) # combine two columns
+
+    plot(lookat(sort(ap, FALSE, NULL), 100)) # plot a random sample
+
+    ap <- cbind(x$rings[x$sex == "I"], predict(fit[[1]], x[x$sex == "I",]))
+
+    plot(lookat(sort(ap, FALSE, NULL), 100)) # plot a random sample
+
+    ## ----------------------------------------------------------------------
+    ## Pivoting: categorial variable
+
+    v <- x
+
+    v$sex <- as.factor(v$sex) # specify which column to pivot
+
+    v
+
+    names(v)
+
+    f <- madlib.lm(rings ~ . - id, data = v)
+
+    f
+
+    lookat(mean((v$rings - predict(f, v))^2)) # mean square error
+
+    ## ----------------------------------------------------------------------
+    ## generic bagging
+
+    fit <- generic.bagging(function(data) {
+                               madlib.lm(rings ~ . - id - sex, data = data)
+                           },
+                           data = y, nbags = 10, fraction = 0.85)
+
+    pred <- predict(fit, newdata = x) # make prediction
+
+    lookat(mean((x$rings - pred)^2))
+
+    ## ---------------------------------------------------------------------
+    ## cross-validation
+    ## no transaction lock number limitation
+
+    err <- generic.cv(function(data) {
+                          madlib.lm(rings ~ . - id - sex, data = data)
+                      },
+                      predict,
+                      function(predicted, data) {
+                          lookat(mean((data$rings - predicted)^2))
+                      }, data = y)
+
+    err
+
+    ## ----------------------------------------------------------------------
+    ## logistic regression
+
+    g <- madlib.glm(rings < 10 ~ . - id - sex, data = x,
+                    family = "binomial")
+
+    g
+
+    ## accuracy
+    lookat(mean(((x$rings<10) == predict(g, x))))
+
+    ## ----------------------------------------------------------------------
+    ## array column support
+
+    z <- db.data.frame("madlibtestdata.lin_auto_mpg_oi")
+
+    lookat(z, 10)
+
+    madlib.lm(y ~ x, data = z)
+
+    madlib.lm(y ~ x - `x[1]`, data = z) # `x[1]` is a valid R variable name
+
+    ## ----------------------------------------------------------------------
+    ## deal with NULL values in the table
+
+    delete("null_data", conn.id = 1)
+    w <- as.db.data.frame(null.data, "null_data", conn.id = 1)
+
+    dim(w)
+
+    lookat(w, 10)
+
+    db.objects("null", conn.id = 2)
+
+    madlib.lm(sf_mrtg_pct_assets ~ ., data = w) # will fail 
+
+    for (i in 1:10) w <- w[!is.na(w[i]),] # filter NULL values
+
+    w[is.na(w)] <- 20
+
+    dim(w)
+
+    madlib.lm(sf_mrtg_pct_assets ~ ., data = w)
+
+    ## ----------------------------------------------------------------------
+    ## ----------------------------------------------------------------------
+    ## ----------------------------------------------------------------------
+    ## quick prototype linear regression
+
+    ## Comparison:
+
+    ## normal R script, computation runs in memory
+    ## cannot run on big data
+    r.linregr <- function (x, y)
+    {
+        a <- crossprod(x)
+        b <- crossprod(x, y)
+        solve(a) %*% b
+    }
+
+    dat <- lookat(x, "all")
+
+    r.linregr(as.matrix(cbind(1, dat[,-c(1,2,10)])), dat$rings)
+
+    ## ------------------------------------------------
+    ## PivotalR script, computation runs in database
+    ## Assume that the feature number is small (row number is big)
+    ## So the crossprod result is small and can be loaded into memory 
+    ## Run on the big data in database
+    linregr <- function (x, y)
+    {
+        a <- crossprod(x)
+        b <- crossprod(x, y)
+        solve(lookat(a, "all")) %*% lookat(b, "all")
+    }
+
+    linregr(db.array(1, x[,-c(1,2,10)]), x$rings)
+
+    ## ----------------------------------------------------------------------
+    ## ----------------------------------------------------------------------
+    ## compute all eigenvectors in parallel
+    ## can be used for tables with features < 1000
+
+    pca <- function (x, center = TRUE, scale = FALSE)
+    {
+        y <- scale(x, center = center, scale = scale) # centering and scaling
+        z <- as.db.data.frame(y, verbose = FALSE) # create an intermediate table to save computation
+        m <- lookat(crossprod(z)) # one scan of the table to compute Z^T * Z
+        d <- delete(z) # delete the intermediate table
+        res <- eigen(m) # only this computation is in R
+        n <- attr(y, "row.number") # save the computation to count rows
+     
+        ## return the result
+        list(val = sqrt(res$values/(n-1)), # eigenvalues
+             vec = res$vectors, # columns of this matrix are eigenvectors
+             center = attr(y, "scaled:center"),
+             scale = attr(y, "scaled:scale"))
+    }
+
+    dat <- db.data.frame("madlibtestdata.pca_mat_600_100", conn.id = 2)
+
+    q <- pca(dat[,-1])
+
+    q$val
+
+    q$center
+
