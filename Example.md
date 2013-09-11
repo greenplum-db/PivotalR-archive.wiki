@@ -235,3 +235,36 @@
 
     q$center
 
+    ## -------------------------------------------------------------
+    ## ARIMA model
+    ## -------------------------------------------------------------
+
+    ## Time series data has two columns: time stamp and time series value
+    x <- db.data.frame("tseries")
+
+    dim(x)
+
+    names(x)
+
+    ## one can use expressions
+    s <- madlib.arima(tval+2 ~ I(tid + 1), x, order = c(2,0,1))
+
+    s
+
+    lookat(sort(s$residuals, F, s$residuals$tid), 10)
+
+    ## delete all resulting tables
+    delete(s)
+
+    ## expressions can also be used in this interface
+    s1 <- madlib.arima(x$tval, x$tid, order = c(2,0,1))
+
+    s1
+
+    lookat(sort(s1$residuals, F, s1$residuals$tid_opr), 10)
+
+    s1$exec.time
+
+    pred <- predict(s1, n.ahead = 10)
+
+    lookat(pred)
