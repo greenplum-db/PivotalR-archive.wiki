@@ -29,6 +29,12 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 3. [Useful R Code Snippets](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-r-code-snippets)
 
+    [`Call a hidden function from commend line for testing`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#call-a-hidden-function-from-commend-line-for-testing)
+
+    [Raise an error](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#raise-an-error)
+
+    [Output a string](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#output-a-string)
+
 # Useful Utility Functions in PivotalR
 
 #### `cbind`
