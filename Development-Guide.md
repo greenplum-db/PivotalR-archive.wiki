@@ -27,7 +27,7 @@ Here is a simple guide for developing wrapper functions of MADlib.
 #### `.db.getQuery (query, con.id)`
 Execute the query string in connection conn.id, returns a data.frame,
 which is the result of the SQL query. The function .get.params is
-preferred than this one. One should use [`.get.res`]() function instead.
+preferred than this one. One should use [`.get.res`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#getres-sql-tbloutput--null-connid) function instead.
 
 #### `.load.func (funcname, conn.id)`
 Load a SQL function definition from `inst/sql/`
@@ -39,7 +39,7 @@ Suppress all warnings, returns the original warning levels
 Restore the original levels
 
 #### `.check.madlib.version (data, allowed.version=0.6)`
-When MADlib version is smaller than allowed.version, raise an error
+When MADlib version is smaller than `allowed.version`, raise an error
 
 #### `.get.params (formula, data)`
 Analyze a formula and get the dependent, independent and grouping
