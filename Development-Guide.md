@@ -142,3 +142,7 @@ intermediate table for `db.Rquery` and `db.view` objects.
     }
 
 # Examples
+
+#### [Linear Regression](https://github.com/madlib-internal/PivotalR/wiki/Example:-Linear-Regression)
+
+#### [ARIMA](https://github.com/madlib-internal/PivotalR/wiki/Example:-ARIMA)
