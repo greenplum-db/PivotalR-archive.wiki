@@ -15,7 +15,7 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 2. [Useful Hidden Utility Functions in PivotalR](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-hidden-utility-functions-in-pivotalr)
 
-    [`Call a hidden function from command line for testing`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#call-a-hidden-function-from-commend-line-for-testing)
+    [`Call a hidden function from command line for testing`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#call-an-internal-function-from-command-line-for-testing)
 
     [`.db.getQuery`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#dbgetquery-query-conid)
     [`.load.func`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#loadfunc-funcname-connid)
@@ -36,6 +36,10 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [`Output a string`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#output-a-string)
 
     [`Join multiple strings`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#join-multiple-strings)
+
+    [`Exception handling`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#exception-handling)
+
+    [`Set the result class`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#set-the-result-class)
 
 # Useful Utility Functions in PivotalR
 
@@ -123,13 +127,13 @@ intermediate table for `db.Rquery` and `db.view` objects.
 #### Set the result class
     class(rst) <- "arima.css.madlib"
 
-#### Get the command call as a string
-    call <- deparse(math.call())
-
 #### Check whether an object belongs to a class
     is(x, "db.Rquery")
     is(res, .err.class)
     is(res, "data.frame")
+
+#### Get the command call as a string
+    call <- deparse(math.call())
 
 #### Check whether an argument is missing
     if (missing(j)) {
