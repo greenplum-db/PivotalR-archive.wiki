@@ -10,6 +10,24 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [`delete`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#delete)
     [`content`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#content)
     [`conn.eql`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#conneql)
+    [`as.factor`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#asfactor)
+    [`eql`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#eql)
+
+2. [Useful Hidden Utility Functions in PivotalR](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-hidden-utility-functions-in-pivotalr)
+
+    [`.db.getQuery`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#dbgetquery-query-conid)
+    [`.load.func`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#loadfunc-funcname-connid)
+    [`.suppress.warnings`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#suppresswarnings-connid)
+    [`.restore.warnings`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#restorewarnings-prewarn)
+    [`.check.madlib.version`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#checkmadlibversion-data-allowedversion06)
+    [`.get.params`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#getparams-formula-data)
+    [`.get.res`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#getres-sql-tbloutput--null-connid)
+    [`.is.conn.id.valid`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#isconnidvalid-connid)
+    [`.unique.string`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#uniquestring-)
+    [`.strip`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#strip-str-rm--s)
+    [`.get.dbms.str`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#getdbmsstr-connid)
+
+3. [Useful R Code Snippets](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-r-code-snippets)
 
 # Useful Utility Functions in PivotalR
 
