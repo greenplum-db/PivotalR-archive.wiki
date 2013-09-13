@@ -166,8 +166,12 @@ intermediate table for `db.Rquery` and `db.view` objects.
     }
 
 #### Regular expression and `gsub`
+    gsub(regular-expression-to-replace, new-regular-expression, your-string)
+
+
 
 #### The `for` loop
+    for (i in seq_len(n)) print(i) # seq_len(0) is integer(0), loop is not executed
 
 # Examples
 
