@@ -44,6 +44,7 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [**`Check whether an argument is missing`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#check-whether-an-argument-is-missing)
     [**`Regular expression and gsub`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#regular-expression-and-gsub)
     [**`The for loop`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#the-for-loop)
+    [**`Check NULL value`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#check-null-value)
 
 4. [Examples](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#examples)
 
