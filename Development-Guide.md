@@ -4,76 +4,70 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 #### `cbind`
 
-** db.data.frame
+#### `db.data.frame`
 
-** as.db.data.frame
+#### `as.db.data.frame`
 
-** conn.id
+#### `conn.id`
 
-** names
+#### `names`
 
-** delete
+#### `delete`
 
-** content
+#### `content`
 
-** conn.eql
+#### `conn.eql`
 
-** as.factor
+#### `as.factor`
 
-** eql
+#### `eql`
 
-* Useful Hidden Utility Functions in PivotalR
+# Useful Hidden Utility Functions in PivotalR
 
-** .db.getQuery (query, con.id)
+#### `.db.getQuery (query, con.id)`
 Execute the query string in connection conn.id, returns a data.frame,
 which is the result of the SQL query. The function .get.params is
 preferred than this one. One should use .get.res function instead.
 
-** .load.func (funcname, conn.id)
-Load a SQL function definition from inst/sql/
+#### `.load.func (funcname, conn.id)`
+Load a SQL function definition from `inst/sql/`
 
-** .suppress.warnings (conn.id)
+#### `.suppress.warnings (conn.id)`
 Suppress all warnings, returns the original warning levels
 
-** .restore.warnings (pre.warn)
+#### `.restore.warnings (pre.warn)`
 Restore the original levels
 
-** .check.madlib.version (data, allowed.version=0.6)
+#### `.check.madlib.version (data, allowed.version=0.6)`
 When MADlib version is smaller than allowed.version, raise an error
 
-** .get.params (formula, data)
+#### `.get.params (formula, data)`
 Analyze a formula and get the dependent, independent and grouping
 variables. Do pivoting if factor column is specified. Create
-intermediate table for db.Rquery and db.view.
+intermediate table for `db.Rquery` and `db.view` objects.
 
-** .get.res (sql, tbl.output = NULL, conn.id)
+#### `.get.res (sql, tbl.output = NULL, conn.id)`
 
-** .is.conn.id.valid (conn.id)
+#### `.is.conn.id.valid (conn.id)`
 
-** .unique.string ()
+#### `.unique.string ()`
 
-** .strip (str, rm = "\\s")
+#### `.strip (str, rm = "\\s")`
 
-** .get.dbms.str (conn.id)
+#### `.get.dbms.str (conn.id)`
 
-* Useful R Code Snippets
+# Useful R Code Snippets
 
-** Call a hidden function from commend line for testing
-#+begin_src R
-PivotalR:::.unique.string()
-#+end_src
+#### Call a hidden function from commend line for testing
+    PivotalR:::.unique.string()
 
-** Raise an error
-#+begin_src R
-stop("We have ",
-     "an error at line ", 365, "!")
-#+end_src
+#### Raise an error
+    stop("We have ",
+         "an error at line ", 365, "!")
 
-** Output a string
-#+begin_src R
-cat("We have ",
-    "a string here ", 365, sep = "")
-#+end_src
+#### Output a string
+    cat("We have ",
+        "a string here ", 365, sep = "")
 
 ** Join multiple strings
 #+begin_src R
