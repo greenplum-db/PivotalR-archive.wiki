@@ -56,6 +56,10 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 4. [Examples](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#examples)
 
+    [`S3 example`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#s3-example)
+
+    [`S4 example`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#s4-example)
+
 # Useful Utility Functions in PivotalR
 
 #### `schema.madlib`
