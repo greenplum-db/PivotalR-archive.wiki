@@ -69,44 +69,32 @@ intermediate table for `db.Rquery` and `db.view` objects.
     cat("We have ",
         "a string here ", 365, sep = "")
 
-** Join multiple strings
-#+begin_src R
-paste("We have", "something at", 365)
-paste("We have ", "something at ", 365, sep="")
-paste0("We have ", "something at ", 365)
+#### Join multiple strings
+    paste("We have", "something at", 365)
+    paste("We have ", "something at ", 365, sep="")
+    paste0("We have ", "something at ", 365)
 
-a <- c(1,2,3)
-paste(a, "is a", collapse=" + ", sep="")
-#+end_src
+    a <- c(1,2,3)
+    paste(a, "is a", collapse=" + ", sep="")
 
-** Exception handling
-#+begin_src R
-res <- try(.db.getQuery(sql, conn.id(x)), silent = TRUE)
-if (is(res, .err.class))
-    stop("Could not do the summary!")
-#+end_src
+#### Exception handling
+    res <- try(.db.getQuery(sql, conn.id(x)), silent = TRUE)
+    if (is(res, .err.class))
+        stop("Could not do the summary!")
 .get.res already has exception handling built in.
 
-** Set the result class
-#+begin_src R
-class(rst) <- "arima.css.madlib"
-#+end_src
+#### Set the result class
+    class(rst) <- "arima.css.madlib"
 
-** Get the command call as a string
-#+begin_src R
-call <- deparse(math.call())
-#+end_src
+#### Get the command call as a string
+    call <- deparse(math.call())
 
-** Check whether an object belongs to a class
-#+begin_src R
-is(x, "db.Rquery")
-is(res, .err.class)
-is(res, "data.frame")
-#+end_src
+#### Check whether an object belongs to a class
+    is(x, "db.Rquery")
+    is(res, .err.class)
+    is(res, "data.frame")
 
-** Check whether an argument is missing
-#+begin_src R
-if (missing(j)) {
-    stop("Error")
-}
-#+end_src
+#### Check whether an argument is missing
+    if (missing(j)) {
+        stop("Error")
+    }
