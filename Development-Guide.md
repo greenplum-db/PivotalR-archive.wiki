@@ -1,8 +1,8 @@
 Here is a simple guide for developing wrapper functions of MADlib.
 
-* Useful Utility Functions in PivotalR
+# Useful Utility Functions in PivotalR
 
-** cbind
+### `cbind`
 
 ** db.data.frame
 
