@@ -28,6 +28,7 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [`.unique.string`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#uniquestring-)
     [`.strip`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#strip-str-rm--s)
     [`.get.dbms.str`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#getdbmsstr-connid)
+    [`.madlib.version.number`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#madlibversionnumberconnid)
 
 3. [Useful R Code Snippets](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-r-code-snippets)
 
@@ -142,6 +143,8 @@ intermediate table for `db.Rquery` and `db.view` objects.
     if (missing(j)) {
         stop("Error")
     }
+
+#### Regular expression and `gsub`
 
 # Examples
 
