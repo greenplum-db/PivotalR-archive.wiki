@@ -158,6 +158,8 @@ intermediate table for `db.Rquery` and `db.view` objects.
 
 #### Regular expression and `gsub`
 
+#### The `for` loop
+
 # Examples
 
 #### [Linear Regression](https://github.com/madlib-internal/PivotalR/blob/master/R/madlib-lm.R)
