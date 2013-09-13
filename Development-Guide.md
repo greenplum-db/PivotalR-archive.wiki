@@ -1,0 +1,1 @@
+Here is a simple guide for developing wrapper functions of MADlib.
