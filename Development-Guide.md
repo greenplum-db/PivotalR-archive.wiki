@@ -51,6 +51,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
     [`Regular expression and gsub`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#regular-expression-and-gsub)
 
+    [`The for loop`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#the-for-loop)
+
 4. [Examples](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#examples)
 
 # Useful Utility Functions in PivotalR
