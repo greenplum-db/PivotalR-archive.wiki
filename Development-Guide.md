@@ -168,7 +168,9 @@ intermediate table for `db.Rquery` and `db.view` objects.
 #### Regular expression and `gsub`
     gsub(regular-expression-to-replace, new-regular-expression, your-string)
 
+    gsub("\\d+", "digits", "1233535 is the number") # returns "digits is the number", note the double slashes
 
+R's regular expressions use `\\` instead of `\`.
 
 #### The `for` loop
     for (i in seq_len(n)) print(i) # seq_len(0) is integer(0), loop is not executed
