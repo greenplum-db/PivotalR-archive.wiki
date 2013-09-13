@@ -40,6 +40,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [`Get the command call as a string`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#get-the-command-call-as-a-string)
     [`Check whether an argument is missing`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#check-whether-an-argument-is-missing)
 
+4. [Examples](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#examples)
+
 # Useful Utility Functions in PivotalR
 
 #### `cbind`
