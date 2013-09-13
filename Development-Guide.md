@@ -15,6 +15,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 2. [Useful Hidden Utility Functions in PivotalR](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-hidden-utility-functions-in-pivotalr)
 
+    [`Call a hidden function from command line for testing`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#call-a-hidden-function-from-commend-line-for-testing)
+
     [`.db.getQuery`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#dbgetquery-query-conid)
     [`.load.func`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#loadfunc-funcname-connid)
     [`.suppress.warnings`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#suppresswarnings-connid)
@@ -29,11 +31,11 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 3. [Useful R Code Snippets](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-r-code-snippets)
 
-    [`Call a hidden function from commend line for testing`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#call-a-hidden-function-from-commend-line-for-testing)
+    [`Raise an error`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#raise-an-error)
 
-    [Raise an error](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#raise-an-error)
+    [`Output a string`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#output-a-string)
 
-    [Output a string](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#output-a-string)
+    [`Join multiple strings`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#join-multiple-strings)
 
 # Useful Utility Functions in PivotalR
 
@@ -57,7 +59,10 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 #### `eql`
 
-# Useful Hidden Utility Functions in PivotalR
+# Useful Internal Utility Functions in PivotalR
+
+#### Call an internal function from command line for testing
+    PivotalR:::.unique.string()
 
 #### `.db.getQuery (query, con.id)`
 Execute the query string in connection conn.id, returns a data.frame,
@@ -92,9 +97,6 @@ intermediate table for `db.Rquery` and `db.view` objects.
 #### `.get.dbms.str (conn.id)`
 
 # Useful R Code Snippets
-
-#### Call a hidden function from commend line for testing
-    PivotalR:::.unique.string()
 
 #### Raise an error
     stop("We have ",
