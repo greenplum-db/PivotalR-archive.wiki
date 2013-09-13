@@ -27,7 +27,7 @@ Here is a simple guide for developing wrapper functions of MADlib.
 #### `.db.getQuery (query, con.id)`
 Execute the query string in connection conn.id, returns a data.frame,
 which is the result of the SQL query. The function .get.params is
-preferred than this one. One should use .get.res function instead.
+preferred than this one. One should use [`.get.res`]() function instead.
 
 #### `.load.func (funcname, conn.id)`
 Load a SQL function definition from `inst/sql/`
