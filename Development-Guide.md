@@ -101,6 +101,8 @@ intermediate table for `db.Rquery` and `db.view` objects.
 
 #### `.get.dbms.str (conn.id)`
 
+#### `.madlib.version.number(conn.id)`
+
 # Useful R Code Snippets
 
 #### Raise an error
