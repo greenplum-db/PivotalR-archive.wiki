@@ -165,6 +165,10 @@ R's regular expressions use `\\` instead of `\`.
 #### The `for` loop
     for (i in seq_len(n)) print(i) # seq_len(0) is integer(0), loop is not executed
 
+#### Check `NULL` value
+    if (is.null(x))
+        stop("Error: cannot be NULL!")
+
 # Examples
 
 #### S3 example
