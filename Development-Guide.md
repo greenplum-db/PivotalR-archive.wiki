@@ -3,6 +3,7 @@ Here is a simple guide for developing wrapper functions of MADlib.
 1. [Useful Utility Functions in PivotalR](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-utility-functions-in-pivotalr)
 
     [`cbind`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#cbind)
+    [`db.array`]()
     [`db.data.frame`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#dbdataframe)
     [`as.db.data.frame`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#asdbdataframe)
     [`conn.id`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#connid)
@@ -47,6 +48,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
 # Useful Utility Functions in PivotalR
 
 #### `cbind`
+
+#### `db.array`
 
 #### `db.data.frame`
 
