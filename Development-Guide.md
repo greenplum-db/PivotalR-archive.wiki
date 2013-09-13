@@ -57,6 +57,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 # Useful Utility Functions in PivotalR
 
+#### `schema.madlib`
+
 #### `cbind`
 
 #### `db.array`
