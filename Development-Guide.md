@@ -55,7 +55,11 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 #### `schema.madlib`
 
+Returns MADlib schema name
+
 #### `cbind`
+
+Combine two `db.obj` objects
 
 #### `db.array`
 
