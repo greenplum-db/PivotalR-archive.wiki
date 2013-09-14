@@ -63,23 +63,43 @@ Combine two `db.obj` objects
 
 #### `db.array`
 
+Combine multiple columns to form a column of array
+
 #### `db.data.frame`
+
+Create a wrapper of a table
 
 #### `as.db.data.frame`
 
+Create a copy of a table, `data.frame`, or file
+
 #### `conn.id`
+
+Returns the connection ID of an object
 
 #### `names`
 
+Returns all the column names
+
 #### `delete`
+
+Delete all related tables of an object (`db.data.frame`, table name, ...).
 
 #### `content`
 
+Returns the table name or SQL query of a `db.obj` object.
+
 #### `conn.eql`
+
+Are two connection ID equal?
 
 #### `as.factor`
 
+Convert a column into a categorial variable.
+
 #### `eql`
+
+Are two `db.obj` objects equal;
 
 # Useful Internal Utility Functions in PivotalR
 
