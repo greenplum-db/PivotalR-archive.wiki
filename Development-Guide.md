@@ -130,6 +130,8 @@ intermediate table for `db.Rquery` and `db.view` objects.
 
 #### `.get.res (sql, tbl.output = NULL, conn.id)`
 
+SImilar to `.db.getQuery` but has exception handling. Returns the execution result.
+
 #### `.is.conn.id.valid (conn.id)`
 
 Check whether conn.id represents a valid existing connection
