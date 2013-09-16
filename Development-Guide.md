@@ -132,13 +132,23 @@ intermediate table for `db.Rquery` and `db.view` objects.
 
 #### `.is.conn.id.valid (conn.id)`
 
+Check whether conn.id represents a valid existing connection
+
 #### `.unique.string ()`
+
+Generate a unique string.
 
 #### `.strip (str, rm = "\\s")`
 
+Remove the string `rm` from the beginning and end of the string `str`.
+
 #### `.get.dbms.str (conn.id)`
 
+Get the DBMS name (Greenplum, Postgres, or HAWQ).
+
 #### `.madlib.version.number(conn.id)`
+
+Get a double value which is the MADlib version number in the connected database.
 
 # Useful R Code Snippets
 
