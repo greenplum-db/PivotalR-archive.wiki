@@ -244,4 +244,8 @@ R's regular expressions use `\\` instead of `\`.
         $ R CMD check --as-cran PivotalR_0.1.100.tar.gz
         $ R CMD install PivotalR_0.1.100.tar.gz
 
-Correct all errors, warnings and notes in the second step.
+   Correct all errors, warnings and notes in the second step.
+
+5. File the pull request. 
+
+    For MADlib team member, directly push the code into a new branch.
