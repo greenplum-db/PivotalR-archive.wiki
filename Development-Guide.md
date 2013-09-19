@@ -14,6 +14,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [**`conn.eql`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#conneql)
     [**`as.factor`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#asfactor)
     [**`eql`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#eql)
+    [**`lookat`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#lookat)
+    [**`arraydb.to.arrayr`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#arraydbtoarrayr)
 
 2. [Useful Internal Utility Functions in PivotalR](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#useful-internal-utility-functions-in-pivotalr)
 
