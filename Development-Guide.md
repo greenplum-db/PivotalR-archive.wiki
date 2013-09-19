@@ -53,6 +53,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [**`S3 example`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#s3-example)
     [**`S4 example`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#s4-example)
 
+5. [After the coding of your `madlib.newwrapper`](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#after-the-coding-of-your-madlibnewwrapper)
+
 # Useful Utility Functions in PivotalR
 
 The following functions are exposed to the users. For details, please refer to PivotalR's user manual.
@@ -236,7 +238,7 @@ R's regular expressions use `\\` instead of `\`.
 
 3. Add user doc into the folder `man/`
 
-4. On the upper directory of `PivotalR/`, run (for version 0.1.100)
+4. On the upper directory of `PivotalR/`, run (for example, version 0.1.100)
 
         $ R CMD build --resave-data PivotalR 2>/dev/null
         $ R CMD check --as-cran PivotalR_0.1.100.tar.gz
