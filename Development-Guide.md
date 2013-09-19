@@ -236,7 +236,7 @@ R's regular expressions use `\\` instead of `\`.
 
 2. Double check that all new internal functions start with "."
 
-3. Add user doc into the folder `man/`
+3. Add user doc into the folder `man/`. You can use the existing user doc as prototypes.
 
 4. On the upper directory of `PivotalR/`, run (for example, version 0.1.100)
 
