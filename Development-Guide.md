@@ -55,6 +55,8 @@ Here is a simple guide for developing wrapper functions of MADlib.
 
 # Useful Utility Functions in PivotalR
 
+The following functions are exposed to the users. For details, please refer to PivotalR's user manual.
+
 #### `schema.madlib`
 
 Returns MADlib schema name
@@ -115,6 +117,8 @@ This can be used together with `lookat(table_name, "all", array = FALSE)` to par
 
 #### Call an internal function from command line for testing
     PivotalR:::.unique.string()
+
+The following functions are "hidden" from the user, and you can call them only from within a PivotalR's function definition. You cannot call these functions from R's command line. However, when you are developing wrapper functions for MADlib, it is helpful to try and play around with these functions from command line. Then you can use the above method to call them.
 
 #### `.db.getQuery (query, con.id)`
 Execute the query string in connection conn.id, returns a data.frame,
