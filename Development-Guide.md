@@ -101,6 +101,14 @@ Convert a column into a categorial variable.
 
 Are two `db.obj` objects equal;
 
+#### `lookat`
+
+Load part or all of a table into memory. Try `lookat(table_name, "all", array = FALSE)` and `lookat(table_name, "all")` to see the difference.
+
+### `arraydb.to.arrayr`
+
+This can be used together with `lookat(table_name, "all", array = FALSE)` to parse the results of an execution.
+
 # Useful Internal Utility Functions in PivotalR
 
 #### Call an internal function from command line for testing
