@@ -227,3 +227,19 @@ R's regular expressions use `\\` instead of `\`.
 
 #### S4 example
 [ARIMA](https://github.com/madlib-internal/PivotalR/blob/master/R/madlib-arima.R)
+
+# After the coding of your `madlib.newwrapper`
+
+1. Add export("madlib.newwrapper") into the file `NAMESPACE` to expose it to the user
+
+2. Double check that all new internal functions start with "."
+
+3. Add user doc into the folder `man/`
+
+4. On the upper directory of `PivotalR/`, run (for version 0.1.100)
+
+        $ R CMD build --resave-data PivotalR 2>/dev/null
+        $ R CMD check --as-cran PivotalR_0.1.100.tar.gz
+        $ R CMD install PivotalR_0.1.100.tar.gz
+
+Correct all errors, warnings and notes in the second step.
