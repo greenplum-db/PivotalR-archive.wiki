@@ -8,6 +8,14 @@
 
 Newest features in [master](https://github.com/madlib-internal/PivotalR/tree/master)
 
+* ARIMA wrapper function for MADlib
+
+* Full support for HAWQ
+
+* Better `delete` function
+
+* Better organization of user manual
+
 * A graphical user interface based upon package [`shiny`](http://www.rstudio.com/shiny/)
 
 * `sample` with or without replacement
