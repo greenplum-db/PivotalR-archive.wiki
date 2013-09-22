@@ -42,6 +42,7 @@ Here is a simple guide for developing wrapper functions of MADlib.
     [**`Exception handling`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#exception-handling)
     [**`Set the result class`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#set-the-result-class)
     [**`Check whether an object belongs to a class`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#check-whether-an-object-belongs-to-a-class)
+    [**`Get the command call as a language object`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#get-the-command-call-as-a-language-object)
     [**`Get the command call as a string`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#get-the-command-call-as-a-string)
     [**`Check whether an argument is missing`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#check-whether-an-argument-is-missing)
     [**`Regular expression and gsub`**](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide#regular-expression-and-gsub)
