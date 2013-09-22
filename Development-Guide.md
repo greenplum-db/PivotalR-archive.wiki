@@ -200,8 +200,11 @@ Get a double value which is the MADlib version number in the connected database.
     is(res, .err.class)
     is(res, "data.frame")
 
+#### Get the command call as a language object
+    call <- match.call()
+
 #### Get the command call as a string
-    call <- deparse(match.call())
+    cat(match.call())
 
 #### Check whether an argument is missing
     if (missing(j)) {
