@@ -1,3 +1,4 @@
+```r
     library(PivotalR)
 
     ## get the help for the package
@@ -268,3 +269,4 @@
     pred <- predict(s1, n.ahead = 10)
 
     lookat(pred)
+```
