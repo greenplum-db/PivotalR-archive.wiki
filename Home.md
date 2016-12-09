@@ -6,6 +6,8 @@
 
 ***[Development Guide](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide)***
 
+***[PivotalR website](https://pivotalsoftware.github.io/gp-r/)***
+
 Recent features added to [master](https://github.com/madlib-internal/PivotalR/tree/master):
 
 * SVM wrapper function for MADlib
