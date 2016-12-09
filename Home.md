@@ -36,9 +36,9 @@ border="10" />
 
 ### Big Data
 
-PivotalR is an R front-end to [PostgreSQL](http://www.postgresql.org/) and PostgreSQL-like databases like [Pivotal](http://pivotal.io/)'s [Pivotal Greenplum](https://pivotal.io/big-data/pivotal-greenplum) and [Pivotal HDB](https://pivotal.io/big-data/pivotal-hdb).
+PivotalR is an R front-end to [PostgreSQL](http://www.postgresql.org/) and PostgreSQL-like databases like [Pivotal Greenplum](https://pivotal.io/big-data/pivotal-greenplum) and [Pivotal HDB/HAWQ](https://pivotal.io/big-data/pivotal-hdb).
 
-When running on the products of [Pivotal](http://pivotal.io/), PivotalR utilizes the full power of parallel computation and distributed storage inherent in Greenplum and HDB, and thus gives the normal R user access to Big Data.  
+When running on databases from [Pivotal](http://pivotal.io/), PivotalR utilizes the full power of parallel computation and distributed storage inherent in Greenplum and HDB/HAWQ, and thus gives the normal R user access to Big Data.  
 
 ### Machine Learning
 
