@@ -1,36 +1,22 @@
 ---------------------------
 
-***This page is for [master](https://github.com/madlib-internal/PivotalR/tree/master) branch only.***
+***This page is for the [master](https://github.com/madlib-internal/PivotalR/tree/master) branch only.***
 
 ***[Examples](https://github.com/madlib-internal/PivotalR/wiki/Example)***
 
 ***[Development Guide](https://github.com/madlib-internal/PivotalR/wiki/Development-Guide)***
 
-Newest features in [master](https://github.com/madlib-internal/PivotalR/tree/master)
+Newest features in [master](https://github.com/madlib-internal/PivotalR/tree/master) as of Dec 2016:
 
-* ARIMA wrapper function for MADlib
+* SVM wrapper function for MADlib
 
-* Full support for HAWQ
+* LDA wrapper function for MADlib
 
-* Better `delete` function
-
-* Better organization of user manual
-
-* A graphical user interface based upon package [`shiny`](http://www.rstudio.com/shiny/)
-
-* `sample` with or without replacement
-
-* `generic.cv` for cross-validation
-
-* `generic.bagging` for bagging
-
-* `crossprod` for multiplication of two matrices
-
-* Full support for columns with array values
+* K-means wrapper for MADlib
 
 ---------------------------
 
-PivotalR is an R package, which you can download from [CRAN](http://cran.r-project.org/web/packages/PivotalR/index.html). However, [GitHub](https://github.com/madlib-internal/PivotalR) has the latest code, which has many more functionalities but is less stable.
+PivotalR is an R package which you can download from [CRAN](http://cran.r-project.org/web/packages/PivotalR/index.html). However, [GitHub](https://github.com/madlib-internal/PivotalR) has the latest code, which may have more functionality but is less stable.
 
 ### GUI
 
