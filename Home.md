@@ -18,7 +18,7 @@ Recent features added to [master](https://github.com/madlib-internal/PivotalR/tr
 
 ---------------------------
 
-PivotalR is an R package which you can download from [CRAN](http://cran.r-project.org/web/packages/PivotalR/index.html). However, [GitHub](https://github.com/madlib-internal/PivotalR) has the latest code, which may have more functionality but is less stable.
+PivotalR is an R package which you can download from [CRAN](http://cran.r-project.org/web/packages/PivotalR/index.html). However, [GitHub](https://github.com/madlib-internal/PivotalR) has the latest code.
 
 ### GUI
 
@@ -44,7 +44,7 @@ When running on databases from [Pivotal](http://pivotal.io/), PivotalR utilizes 
 
 ### Machine Learning
 
-PivotalR also provides an R wrapper for [Apache MADlib](http://madlib.incubator.apache.org/). MADlib is an open-source library for scalable in-database analytics. It provides data-parallel implementations of mathematical, statistical and machine-learning algorithms for structured and unstructured data. 
+PivotalR also provides an R wrapper for [Apache MADlib (incubating)](http://madlib.incubator.apache.org/). MADlib is an open-source library for scalable in-database analytics. It provides data-parallel implementations of mathematical, statistical and machine-learning algorithms for structured and unstructured data. 
 
 ### Easily Exploring Data Using the Familiar R Syntax
 
